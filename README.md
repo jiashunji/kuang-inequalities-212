@@ -1,20 +1,18 @@
-# 《常用不等式》第四版附录题解与文献索引
+# 《常用不等式》第四版附录问题的文献与解法
 
-[**212 题索引**](report.md)　·　[**题解与反例**](derivations.md)　·　[**证明附记**](notes.md)
+[**阅读全文（PDF）**](inequalities.pdf)　·　[下载 PDF](https://github.com/jiashunji/kuang-inequalities-212/raw/refs/heads/main/inequalities.pdf)　·　[按题号查阅](report.md)
 
-匡继昌《常用不等式》第四版第 838–846 页列出 212 个问题。各题沿用附录编号，列出原书页码、第五版相关条目、文献与适用条件。
+匡继昌《常用不等式》第四版附录收有 212 个问题。本文沿用附录编号，结合第五版与相关文献，讨论若干猜想的证明、反例和适用范围。文末的题号索引可直接跳转到相应条目。
 
 ## 选读
 
-| 题号 | 问题 | 结论 |
-| --- | --- | --- |
-| [116](report.md#q116) | 朱灵三角不等式 | 正指数的下限为 ln(3/2) / ln(π/2) |
-| [139](derivations.md#q139) | 陈计递推数列的单调性 | 利用正态分布的矩，将偶数情形归结为解析估计与有限枚举 |
-| [202](report.md#q202) | 单位正方形内三角形的内切圆 | 最大半径为 (√5 − 1) / 4 |
-| [204](report.md#q204) | Malfatti 圆的周长猜想 | Henderson 给出了反例 |
+- **第 93 题**　随机大圆怎样给出球面距离总和的精确上界？见第 6 页。
+- **第 116 题**　三角函数幂平均不等式的临界指数。见第 8 页。
+- **第 78、83 题**　两组三角形不等式的反例。见第 26、28 页。
+- **第 139 题**　用正态矩的递推关系证明数列的单调性。见第 34–35 页。
 
-## 数据与代码
+## 附录与代码
 
-[逐题数据（TSV）](questions.tsv)　·　[离线检索页（HTML）](https://github.com/jiashunji/kuang-inequalities-212/raw/refs/heads/main/report.html)
+[题解与反例](derivations.md)　·　[证明附记](notes.md)　·　[逐题数据（TSV）](questions.tsv)　·　[离线检索页（HTML）](https://github.com/jiashunji/kuang-inequalities-212/raw/refs/heads/main/report.html)
 
-[第 54、57、65 题](verify_a.py) 使用 SymPy 核验整数枚举和多项式系数。[第 139 题](check139.py) 仅依赖 Python 标准库。
+[第 54、57、65 题的核验程序](verify_a.py) 使用 SymPy。第 139 题的[多项式系数计算](coefficients139.py)与[另一证的整数核验](check139.py)仅依赖 Python 标准库。
